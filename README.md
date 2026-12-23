@@ -1,21 +1,29 @@
 # 🎬 MovieIQ – Movie Revenue Analysis & Predictive Analytics
 
-## Project Overview
+## 🚀 Live Demo
 
-MovieIQ is a data analytics and machine learning project designed to analyze movie revenue, explore film industry trends, and predict whether a movie will be financially successful based on selected features.
+**Live Application:**  
+https://movieiq-cezy2skbta6wpidk2x4xxi.streamlit.app/
+
+**GitHub Repository:**  
+https://github.com/atulsingh03959-boop/MovieIQ
+
+## 📌 Project Overview
+
+MovieIQ is a Data Analytics and Machine Learning project designed to analyze movie revenue, explore film industry trends, and predict whether a movie will be financially successful based on selected features.
 
 The project uses Python, Pandas, Scikit-learn, statistical analysis, and Streamlit to provide an interactive dashboard for exploring movie performance.
 
-## Objectives
+## 🎯 Objectives
 
 - Analyze movie budgets and revenues.
 - Identify revenue trends across movie genres.
 - Explore relationships between popularity, ratings, runtime, budget, and revenue.
 - Perform statistical hypothesis testing.
-- Build a machine learning classification model to predict movie success.
+- Build a Machine Learning classification model to predict movie success.
 - Present insights through an interactive Streamlit dashboard.
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 - Python
 - Pandas and NumPy
@@ -25,7 +33,7 @@ The project uses Python, Pandas, Scikit-learn, statistical analysis, and Streaml
 - Streamlit
 - Joblib
 
-## Project Features
+## ✨ Project Features
 
 ### 1. Dataset Analysis
 - Original and cleaned dataset.
@@ -53,14 +61,15 @@ The project uses Python, Pandas, Scikit-learn, statistical analysis, and Streaml
 
 ### 5. Interactive Dashboard
 - Movie overview and KPI metrics.
-- Genre, budget, and rating filters.
-- Interactive charts.
+- Interactive genre, budget, and rating filters.
+- Dynamic charts and visualizations.
 - Business insights and recommendations.
 - Model evaluation and limitations.
+- Interactive movie success prediction.
 
-## Dataset
+## 📊 Dataset
 
-The project uses a dataset containing 2,000 movie records.
+The project uses a dataset containing **2,000 movie records**.
 
 Main features include:
 
@@ -72,15 +81,17 @@ Main features include:
 - Title
 - Genres
 
-**Target variable:** Movie Success
+**Target Variable:** Movie Success
 
 A movie is labelled successful when:
 
-`Revenue > Budget`
+```python
+Revenue > Budget
+```
 
-Note: This definition is a simplified financial indicator. It does not account for marketing, distribution, production overhead, or other expenses. Therefore, it does not represent actual net profit.
+**Note:** This definition is a simplified financial indicator. It does not account for marketing, distribution, production overhead, or other expenses. Therefore, it does not represent actual net profit.
 
-## Machine Learning Methodology
+## 🤖 Machine Learning Methodology
 
 The project uses the following input features:
 
@@ -92,13 +103,15 @@ The project uses the following input features:
 
 Revenue is excluded from model input features to avoid target leakage because it is used to define the success label.
 
-The dataset is divided into:
+### Dataset Splitting
 
 - Training: 60%
 - Validation: 20%
 - Testing: 20%
 
-The final Random Forest model achieved:
+### Final Model Performance
+
+The final Random Forest model achieved the following results:
 
 | Evaluation Metric | Result |
 |---|---:|
@@ -107,9 +120,11 @@ The final Random Forest model achieved:
 | ROC-AUC | 0.5461 |
 | Decision Threshold | 0.55 |
 
-The model performs better at identifying successful movies than unsuccessful movies. Its ROC-AUC is close to 0.5, indicating weak classification discrimination. Predictions should therefore be treated as experimental estimates, not guaranteed outcomes.
+The model performs better at identifying successful movies than unsuccessful movies.
 
-## Project Structure
+Its ROC-AUC is close to 0.5, indicating weak classification discrimination. Predictions should therefore be treated as experimental estimates, not guaranteed outcomes.
+
+## 📁 Project Structure
 
 ```text
 MovieIQ/
@@ -131,48 +146,46 @@ MovieIQ/
 │   ├── decision_threshold.txt
 │   └── selected_model.txt
 │
-├── assets/
-│   ├── budget_vs_revenue.png
-│   ├── confusion_matrix.png
-│   ├── correlation_heatmap.png
-│   ├── feature_importance.png
-│   ├── genre_distribution.png
-│   ├── roc_curve.png
-│   ├── success_distribution.png
-│   ├── model_comparison.csv
-│   └── model_metrics.json
-│
-└── .venv/
+└── assets/
+    ├── budget_vs_revenue.png
+    ├── confusion_matrix.png
+    ├── correlation_heatmap.png
+    ├── feature_importance.png
+    ├── genre_distribution.png
+    ├── roc_curve.png
+    ├── success_distribution.png
+    ├── model_comparison.csv
+    └── model_metrics.json
 ```
 
-## Installation and Setup
+## ⚙️ Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/atulsingh03959-boop/MovieIQ.git
 cd MovieIQ
 ```
 
-### 2. Create a virtual environment
+### 2. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the environment (Windows)
+### 3. Activate the Environment (Windows)
 
 ```powershell
 .venv\Scripts\activate
 ```
 
-### 4. Install dependencies
+### 4. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 5. Run the Streamlit application
+### 5. Run the Streamlit Application
 
 ```bash
 streamlit run app.py
@@ -182,7 +195,7 @@ The dashboard will open in your browser, usually at:
 
 `http://localhost:8501`
 
-## Project Workflow
+## 🔄 Project Workflow
 
 1. Data Collection
 2. Data Cleaning and Preparation
@@ -194,29 +207,30 @@ The dashboard will open in your browser, usually at:
 8. Model Evaluation
 9. Interactive Streamlit Dashboard
 
-## Limitations
+## ⚠️ Limitations
 
 - The dataset contains only 2,000 movie records.
 - The target classes are imbalanced.
 - The model has limited ability to identify unsuccessful movies.
 - ROC-AUC indicates weak predictive discrimination.
 - Revenue greater than budget does not necessarily mean actual profit.
-- Additional factors such as marketing costs, competition, and audience trends are not included.
+- Additional factors such as marketing costs, competition, distribution expenses, and release timing are not included.
 
-## Key Learnings
+## 📚 Key Learnings
 
 - Data cleaning and preprocessing using Pandas.
-- Exploratory data analysis and visualization.
+- Exploratory Data Analysis and visualization.
 - Statistical hypothesis testing using SciPy.
 - Classification models using Scikit-learn.
 - Model evaluation and interpretation.
 - Interactive dashboard development using Streamlit.
+- Building an end-to-end Data Analytics and Machine Learning project.
 
-## Conclusion
+## 🏁 Conclusion
 
-MovieIQ combines data analytics, statistical methods, and machine learning to explore movie revenue trends and estimate movie success.
+MovieIQ combines Data Analytics, Statistical Methods, and Machine Learning to explore movie revenue trends and estimate movie success.
 
-It demonstrates an end-to-end data analytics workflow, from dataset preparation to interactive dashboard development.
+It demonstrates an end-to-end data analytics workflow, from dataset preparation and exploratory analysis to statistical testing, machine learning, and interactive dashboard development.
 
 ---
 
