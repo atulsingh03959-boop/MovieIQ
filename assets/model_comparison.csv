@@ -1,0 +1,4 @@
+Model,Validation ROC-AUC,Validation Balanced Accuracy,Selected Threshold
+Logistic Regression,0.5025933818503479,0.5263962044147803,0.55
+Random Forest,0.4716738369989143,0.5255920550038197,0.55
+HistGradientBoosting,0.44968035060914324,0.5018093361746613,0.35

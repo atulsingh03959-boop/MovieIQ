@@ -1,0 +1,13 @@
+{
+    "model": "Random Forest",
+    "threshold": 0.55,
+    "accuracy": 0.7325,
+    "balanced_accuracy": 0.5425797113103614,
+    "roc_auc": 0.5460576575127658,
+    "unsuccessful_precision": 0.2727272727272727,
+    "unsuccessful_recall": 0.23376623376623376,
+    "unsuccessful_f1": 0.2517482517482518,
+    "successful_precision": 0.8233532934131736,
+    "successful_recall": 0.8513931888544891,
+    "successful_f1": 0.837138508371385
+}
